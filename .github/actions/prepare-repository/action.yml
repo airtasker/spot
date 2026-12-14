@@ -14,7 +14,7 @@ runs:
   steps:
   - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-  - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+  - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
 
   # A caller inside the test matrix passes its matrix version; every other caller takes
   # the repository's own pin, so no job builds or publishes on whatever Node the runner
